@@ -1,37 +1,31 @@
 # Organización Académica: CVDS Grupo 5
-### Duoc UC — Escuela de Informática y Telecomunicaciones
-### Asignatura: Ciclo de Vida del Software I (AUY1102)
+
+**Duoc UC — Escuela de Informática y Telecomunicaciones**  
+**Asignatura:** Ciclo de Vida del Software I (`AUY1102`)
 
 ---
 
-## Integrantes del Equipo (Grupo 5)
+## Integrantes del Equipo y Roles Funcionales
 
-| Nombre del Estudiante | Usuario GitHub | Rol Funcional en el Proyecto |
+| Integrante | Usuario GitHub | Rol Funcional en el Equipo |
 | :--- | :--- | :--- |
-| **Christian Reyes** | [\@ChRiStIaNo0O\](https://github.com/ChRiStIaNo0O) | Diseño de pipeline CI/CD, contenerización Docker y pruebas automatizadas |
-| **Danilo Romero G.** | [\@DMROMEROG\](https://github.com/DMROMEROG) | Integración de análisis estático, seguridad de dependencias y contenedores |
+| **Christian Reyes** | [@ChRiStIaNo0O](https://github.com/ChRiStIaNo0O) | Diseño del flujo de integración continua, contenerización multi-etapa en Docker, automatización de pruebas unitarias y documentación de arquitectura |
+| **Danilo Romero G.** | [@DMROMEROG](https://github.com/DMROMEROG) | Integración de controles estáticos y de seguridad (SonarCloud, Snyk, GitHub Advanced Security y Docker Scout), reglas de bloqueo y remediación |
 
 ---
 
-## Propósito y Entregas de la Organización
+## Entregas y Repositorios del Grupo
 
-Esta organización agrupa las entregas prácticas y evidencias técnicas del **Grupo 5** en la asignatura **Ciclo de Vida del Software I (AUY1102)**:
-
-1. **Evaluación Parcial N° 2 — Pruebas Unitarias y Análisis de Seguridad II:** instrumentación con Jest e Istanbul, análisis estático con SonarCloud, auditoría de dependencias con Snyk y pm audit\, y remediación de vulnerabilidades.
-2. **Evaluación Parcial N° 3 — Aseguramiento de la Calidad con GitHub y GitHub Actions:** automatización integral mediante \Dockerfile\ multi-etapa (ode:20-alpine\), ejecución de pruebas unitarias dentro del contenedor, publicación condicionada en Docker Hub y compuertas de bloqueo con SonarCloud, Snyk, GitHub Advanced Security (\CodeQL\ y revisión de dependencias) y Docker Scout sobre eventos \push\ a \develop\ y \pull_request\ hacia \main\.
-
----
-
-## Repositorios y Entregas del Grupo
-
-* **[\AUY1102-Pipeline\](https://github.com/CVDS-Grupo5/AUY1102-Pipeline):** repositorio correspondiente a la Evaluación Parcial N° 2 (código fuente TypeScript, pruebas unitarias Jest, script de cobertura y remediaciones iniciales).
-* **\AUY1102-EP3-Pipeline\ (repositorio privado de evaluación):** repositorio de la Evaluación Parcial N° 3 con pipeline CI/CD completo en GitHub Actions, contenerización multi-etapa, endurecimiento de imagen productiva y compuertas de bloqueo ante fallos críticos de calidad o seguridad.
+| Proyecto | Visibilidad | Alcance Técnico Principal |
+| :--- | :--- | :--- |
+| [AUY1102-Pipeline](https://github.com/CVDS-Grupo5/AUY1102-Pipeline) | Público | Evaluación Parcial N° 2: pruebas unitarias con Jest e Istanbul, análisis estático con SonarCloud, auditoría de dependencias con Snyk y remediación inicial de código |
+| `AUY1102-EP3-Pipeline` | **Privado** | Evaluación Parcial N° 3: flujo automatizado en GitHub Actions (`develop` y `main`), ejecución de pruebas dentro de contenedor `Dockerfile` multi-etapa endurecido, publicación condicionada en Docker Hub y bloqueo ante hallazgos críticos |
 
 ---
 
-## Herramientas Integradas en el Ciclo de Vida
+## Tecnologías y Controles de Calidad Aplicados
 
-* **Docker y Docker Scout:** construcción multi-etapa, pruebas unitarias en contenedor y bloqueo por vulnerabilidades CVE críticas o altas.
-* **SonarCloud:** análisis estático continuo y verificación de *Quality Gate* sobre Pull Requests hacia \main\.
-* **Snyk (Code y Open Source):** análisis estático de código fuente y dependencias productivas con umbral de bloqueo alto/crítico.
-* **GitHub Advanced Security:** revisión de dependencias en Pull Requests, análisis semántico con \CodeQL\ y alertas de seguridad.
+- **Contenerización y Registro:** `Docker` multi-etapa (`node:20-alpine` con usuario sin privilegios `node`), `Docker Hub` y `Docker Scout` (bloqueo ante vulnerabilidades críticas o altas).
+- **Calidad Estática y Cobertura:** `SonarCloud` sobre solicitudes de cambio hacia `main` con verificación de umbral de calidad (`87,88 %` de cobertura, `0,0 %` de duplicación y `0` incidencias nuevas).
+- **Seguridad de Código y Dependencias:** `Snyk` (`snyk code test` y `snyk test --prod`) y `GitHub Advanced Security` (revisión de dependencias, análisis semántico `CodeQL` y alertas de seguridad).
+- **Gobernanza y Privacidad:** almacenamiento cifrado de credenciales en secretos de GitHub Actions y resguardo privado del repositorio de entrega.
