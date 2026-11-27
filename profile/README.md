@@ -1,48 +1,37 @@
-# 🏛️ Organización Académica Oficial: CVDS Grupo 5
+# Organización Académica: CVDS Grupo 5
 ### Duoc UC — Escuela de Informática y Telecomunicaciones
 ### Asignatura: Ciclo de Vida del Software I (AUY1102)
 
 ---
 
-## 👥 Integrantes del Equipo (Grupo 5)
+## Integrantes del Equipo (Grupo 5)
 
-| Nombre del Estudiante | Identificador / Usuario GitHub | Rol en el Proyecto |
+| Nombre del Estudiante | Usuario GitHub | Rol Funcional en el Proyecto |
 | :--- | :--- | :--- |
-| **Christian Reyes** | [`@ChRiStIaNo0O`](https://github.com/ChRiStIaNo0O) | **Líder QA y Calidad de Código** |
-| **Danilo Romero G.** | [`@DMROMEROG`](https://github.com/DMROMEROG) | **Líder SecOps y Seguridad de Software** |
+| **Christian Reyes** | [\@ChRiStIaNo0O\](https://github.com/ChRiStIaNo0O) | Diseño de pipeline CI/CD, contenerización Docker y pruebas automatizadas |
+| **Danilo Romero G.** | [\@DMROMEROG\](https://github.com/DMROMEROG) | Integración de análisis estático, seguridad de dependencias y contenedores |
 
 ---
 
-## 📌 Propósito y Contexto de esta Organización
+## Propósito y Entregas de la Organización
 
-Esta organización de GitHub fue constituida y estructurada formalmente por el **Grupo 5** para dar cumplimiento a los requerimientos prácticos y técnicos de la **Evaluación Parcial N° 2: Desarrollo de Pruebas Unitarias y Análisis de Seguridad II** en la asignatura **Ciclo de Vida del Software I (AUY1102)**.
+Esta organización agrupa las entregas prácticas y evidencias técnicas del **Grupo 5** en la asignatura **Ciclo de Vida del Software I (AUY1102)**:
 
-### Caso de Negocio: *Integration Solutions*
-La empresa *Integration Solutions* se encuentra en un proceso de transformación digital orientado a superar ciclos de despliegue manuales y lentos mediante la adopción de **GitHub** y prácticas de aseguramiento continuo (**Shift-Left Testing & DevSecOps**).
-
-El Grupo 5 implementó una suite integral de:
-1. **Pruebas Unitarias y Cobertura Dinámica:** Instrumentación con Jest e Istanbul para componentes de dominio (*Value Objects*).
-2. **Análisis Estático de Seguridad (SAST):** Inspección de código, detección de vulnerabilidades y cumplimiento de *Quality Gate* mediante **SonarCloud**.
-3. **Análisis de Composición de Software (SCA):** Auditoría del árbol de dependencias con **Snyk** y **npm audit**.
-4. **Gobernanza y Detección de Secretos:** Activación de **GitHub Advanced Security** (*Secret Scanning* y *Dependabot*).
-5. **Remediación de Seguridad:** Mitigación de inyecciones SQL, errores de tipado en TypeScript y eliminación de dependencias vulnerables obsoletas.
+1. **Evaluación Parcial N° 2 — Pruebas Unitarias y Análisis de Seguridad II:** instrumentación con Jest e Istanbul, análisis estático con SonarCloud, auditoría de dependencias con Snyk y pm audit\, y remediación de vulnerabilidades.
+2. **Evaluación Parcial N° 3 — Aseguramiento de la Calidad con GitHub y GitHub Actions:** automatización integral mediante \Dockerfile\ multi-etapa (ode:20-alpine\), ejecución de pruebas unitarias dentro del contenedor, publicación condicionada en Docker Hub y compuertas de bloqueo con SonarCloud, Snyk, GitHub Advanced Security (\CodeQL\ y revisión de dependencias) y Docker Scout sobre eventos \push\ a \develop\ y \pull_request\ hacia \main\.
 
 ---
 
-## 📂 Repositorios Activos del Grupo
+## Repositorios y Entregas del Grupo
 
-* 🚀 **[AUY1102-Pipeline](https://github.com/CVDS-Grupo5/AUY1102-Pipeline):**  
-  Repositorio principal del proyecto forkeado desde el material docente oficial de Duoc UC. Contiene el código fuente, la batería de pruebas, el script automatizado `scripts/analisis-pruebas.js`, las remediaciones de seguridad y el informe técnico ejecutivo en formato Markdown.
-
----
-
-## 🛡️ Herramientas y Certificaciones Integradas
-
-* **SonarCloud:** Quality Gate Status: **PASSED / OK** ([Ver Proyecto SonarCloud](https://sonarcloud.io/project/overview?id=CVDS-Grupo5_AUY1102-Pipeline))
-* **Snyk Open Source:** Escaneo SCA de dependencias monitoreado ([Organización Snyk: dmromerog](https://app.snyk.io))
-* **GitHub Advanced Security:** Protección activa contra fugas de credenciales y escaneo de vulnerabilidades.
+* **[\AUY1102-Pipeline\](https://github.com/CVDS-Grupo5/AUY1102-Pipeline):** repositorio correspondiente a la Evaluación Parcial N° 2 (código fuente TypeScript, pruebas unitarias Jest, script de cobertura y remediaciones iniciales).
+* **\AUY1102-EP3-Pipeline\ (repositorio privado de evaluación):** repositorio de la Evaluación Parcial N° 3 con pipeline CI/CD completo en GitHub Actions, contenerización multi-etapa, endurecimiento de imagen productiva y compuertas de bloqueo ante fallos críticos de calidad o seguridad.
 
 ---
 
-> [!NOTE]  
-> Todos los cambios, scripts y documentaciones de esta organización fueron elaborados íntegramente por el Grupo 5, manteniendo estricta trazabilidad de commits en español identificados mediante `[ChRiStIaNo0O]` y `[DMROMEROG]`.
+## Herramientas Integradas en el Ciclo de Vida
+
+* **Docker y Docker Scout:** construcción multi-etapa, pruebas unitarias en contenedor y bloqueo por vulnerabilidades CVE críticas o altas.
+* **SonarCloud:** análisis estático continuo y verificación de *Quality Gate* sobre Pull Requests hacia \main\.
+* **Snyk (Code y Open Source):** análisis estático de código fuente y dependencias productivas con umbral de bloqueo alto/crítico.
+* **GitHub Advanced Security:** revisión de dependencias en Pull Requests, análisis semántico con \CodeQL\ y alertas de seguridad.
